@@ -379,6 +379,25 @@ button[type="submit"]:focus,
   text-decoration: underline !important;
 }
 
+/* Specific styling for Register Now link on login page */
+.account-container .heading-bx p a {
+  color: #00ffff !important;
+  text-decoration: none !important;
+  font-weight: 600 !important;
+  background-color: transparent !important;
+  padding: 2px 4px !important;
+  border-radius: 3px !important;
+  text-shadow: 0 0 2px rgba(0,0,0,0.5) !important;
+  display: inline-block !important;
+  transition: all 0.3s ease !important;
+}
+
+.account-container .heading-bx p a:hover {
+  color: #ffffff !important;
+  text-shadow: 0 0 4px rgba(255,255,255,0.8) !important;
+  transform: scale(1.05) !important;
+}
+
 .account-container .form-control {
   background: #1e1e1e !important; /* Match the card background */
   border: 1px solid #444 !important;

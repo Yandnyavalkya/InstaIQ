@@ -190,13 +190,35 @@ const Login = () => {
         <div className="account-form-inner">
           <div className="account-container">
             <div className="heading-bx left">
-              <h2 className="title-head">
-                Login to your<br />
-                <span>InstaIQ Account</span>
+              <h2 className="title-head" style={{ 
+                wordWrap: 'break-word', 
+                overflowWrap: 'break-word',
+                lineHeight: '1.2',
+                marginBottom: '10px'
+              }}>
+                Login to your
+                <br />
+                <span style={{ 
+                  color: '#6f42c1',
+                  fontWeight: '600'
+                }}>InstaIQ Account</span>
               </h2>
-              <p>
-                Don't have an account? <Link to="/register">Register Now</Link>
-              </p>
+                              <p style={{ 
+                  marginBottom: '20px',
+                  fontSize: '14px',
+                  color: '#666'
+                }}>
+                  Don't have an account? <Link to="/register" style={{ 
+                    color: '#ffff00 !important', 
+                    textDecoration: 'none !important', 
+                    fontWeight: '700',
+                    backgroundColor: 'transparent !important',
+                    padding: '2px 4px',
+                    borderRadius: '3px',
+                    textShadow: '0 0 3px rgba(0,0,0,0.8)',
+                    display: 'inline-block'
+                  }}>Register Now</Link>
+                </p>
             </div>
             {/* Login Method Toggle */}
             <div className="row mb-4">
